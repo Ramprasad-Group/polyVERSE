@@ -1,0 +1,63 @@
+ID,DOI,Monomer_smiles,Polymer_smiles,Steps,Catalyst,Solvent,Atmosphere,Quenching_agent,Precipitating_agent,family,mechanism,Quencher,text_summary
+EX01,10.1021/jacs.9b06259,O=C1OCC=CCO1,O=C(OCC=[*])OCC=[*],"""1. Add the monomer to a vial under argon atmosphere.    
+2. Add Grubbs 2nd generation (G2) catalyst to the vial.
+3. Add anhydrous dichloromethane to dissolve the mixture.    
+4. Stir the reaction mixture. 
+5. Add ethyl vinyl ether to quench the polymerization. 
+6. Stir. 
+7. Add diethyl ether to precipitate the polymer.
+8. Filter the reaction mixture.   
+9. Obtain the final polymer by drying under vacuum.""",Grubbs 2nd generation (G2),DCM,Argon,Ethyl vinyl ether,Diethyl ether,ROMP,ROMP,Ethyl vinyl ether,"""1. Add the monomer to a vial under argon atmosphere.    
+2. Add Grubbs 2nd generation (G2) catalyst to the vial.
+3. Add anhydrous dichloromethane to dissolve the mixture.    
+4. Stir the reaction mixture. 
+5. Add ethyl vinyl ether to quench the polymerization. 
+6. Stir. 
+7. Add diethyl ether to precipitate the polymer.
+8. Filter the reaction mixture.   
+9. Obtain the final polymer by drying under vacuum."""
+EX02,10.1021/jacs.9b08835,COC[C@H]1CC2C=CC1C2,COC[C@H]1CC(C=[*])CC1C=[*],"1. Add monomer to dicholormethane in a reaction vial.
+2. Add Gubbs 3rd generation (G3)  catalyst with dicholormethane. 
+3. Stir the reaction mixture.
+4. Add ethyl vinyl ether in CDCl3 or THF. 
+5. Obtain the final polymer sample by drying under vacuum",Grubbs 3rd generation (G3),DCM,Air,Ethyl vinyl ether,_,ROMP,ROMP,Ethyl vinyl ether,"1. Add monomer to dicholormethane in a reaction vial.
+2. Add Gubbs 3rd generation (G3)  catalyst with dicholormethane. 
+3. Stir the reaction mixture.
+4. Add ethyl vinyl ether in CDCl3 or THF. 
+5. Obtain the final polymer sample by drying under vacuum"
+EX03,10.1002/macp.202100098,O=C(OC(C)(C)C)N1C2C=CC(C2)O1,O=C(OC(C)(C)C)N(OC(C1)C=[*])C1C=[*],"1. Add the monomer to dichloromethane.    
+2. Add Grubbs 3rd generation (G3) catalyst in dichloromethane in separate vial.
+3. Add catalyst to monomer at room temperature.    
+4. Stir the reaction mixture. 
+5. Add ethyl vinyl ether to quench the polymerization. 
+6. Stir. 
+7. Add cold ethyl ether to precipitate the polymer.
+8. Filter the reaction mixture.   
+9. Obtain the final polymer by drying under vacuum.",Grubbs 3rd generation (G3),DCM,Air,Ethyl vinyl ether,Ethyl ether,ROMP,ROMP,Ethyl vinyl ether,"1. Add the monomer to dichloromethane.    
+2. Add Grubbs 3rd generation (G3) catalyst in dichloromethane in separate vial.
+3. Add catalyst to monomer at room temperature.    
+4. Stir the reaction mixture. 
+5. Add ethyl vinyl ether to quench the polymerization. 
+6. Stir. 
+7. Add cold ethyl ether to precipitate the polymer.
+8. Filter the reaction mixture.   
+9. Obtain the final polymer by drying under vacuum."
+EX04,10.1021/ma050686l,"
+O[C@@H]1CC/C=C\CC[C@H]1O",O[C@H](CCC=[*])[C@H](O)CCC=[*],"1. Add monomer to a vial. 
+2. Add Grubbs 1st generation (G1) catalyst to the vial
+3. Stir the reaction mixture.
+4. Obtain the final polymer sample by drying under vacuum.",Grubbs 1st generation (G1),Bulk,Air,_,_,ROMP,ROMP,,"1. Add monomer to a vial. 
+2. Add Grubbs 1st generation (G1) catalyst to the vial
+3. Stir the reaction mixture.
+4. Obtain the final polymer sample by drying under vacuum."
+EX05,10.1021/acs.macromol.6b00590,C12(OCCO2)CCC=CCC1,[*]=CCCC1(OCCO1)CCC=[*],"1. Add Grubbs 1st generation (G1) catalyst in dichloromethane solution under nitrogen.  
+2. Add the monomer to the flask after evaporating dichloromethane.  
+3. Add ethyl vinyl ether to quench the polymerization. 
+4. Add methanol to precipitate the polymer 
+5. Filter the reaction mixture.    
+6. Obtain the final polymer by drying under vacuum",Grubbs 1st generation (G1),DCM,N2,Ethyl vinyl ether,Methanol,ROMP,ROMP,Ethyl vinyl ether,"1. Add Grubbs 1st generation (G1) catalyst in dichloromethane solution under nitrogen.  
+2. Add the monomer to the flask after evaporating dichloromethane.  
+3. Add ethyl vinyl ether to quench the polymerization. 
+4. Add methanol to precipitate the polymer 
+5. Filter the reaction mixture.    
+6. Obtain the final polymer by drying under vacuum"
